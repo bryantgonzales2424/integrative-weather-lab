@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Integrative Weather Lab</title>
+</head>
+<body>
+  <h1>Integrative Weather Lab</h1>
+
+  <label for="location">Select coordinates:</label>
+  <select id="location">
+    <option value="14.5995,120.9842">Manila (14.5995, 120.9842)</option>
+    <option value="51.5072,-0.1276">London (51.5072, -0.1276)</option>
+    <option value="35.6762,139.6503">Tokyo (35.6762, 139.6503)</option>
+  </select>
+
+  <button id="fetch-btn" type="button">Fetch Weather</button>
+
+  <div id="output" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
